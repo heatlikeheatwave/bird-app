@@ -1,10 +1,10 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import { BirdCard } from "./components/BirdCard";
 
 export default function Home() {
   return (
     <main>
-      <h1>Bird App</h1>
+      <h1 className="text-3xl font-bold underline">Bird App</h1>
+      <BirdCard />
     </main>
   );
 }

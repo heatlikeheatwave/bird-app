@@ -19,7 +19,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./src/*"],
+      "@ui/*": ["./src/app/components/ui/*"],
+      "@components/*": ["./src/app/components/*"]
     }
   },
   "include": [
